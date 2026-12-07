@@ -127,6 +127,7 @@ const streamerFaviconToggle = document.getElementById("pref-enable-streamer-favi
 const tabLiveIconToggle = document.getElementById("pref-enable-tab-live-icon");
 const keepQualityToggle = document.getElementById("pref-keep-quality");
 const pipButtonToggle = document.getElementById("pref-pip-button");
+const youtubeClipToggle = document.getElementById("pref-youtube-clip");
 const autoRefreshToggle = document.getElementById("pref-auto-refresh");
 const clipDownloadToggle = document.getElementById("pref-clip-download");
 const vodUnmuteToggle = document.getElementById("pref-vod-unmute");
@@ -1434,6 +1435,9 @@ function renderPreferences() {
   if (pipButtonToggle) {
     pipButtonToggle.checked = prefs.enablePipButton !== false;
   }
+  if (youtubeClipToggle) {
+    youtubeClipToggle.checked = prefs.enableYoutubeClip !== false;
+  }
   if (autoRefreshToggle) {
     autoRefreshToggle.checked = prefs.autoRefreshPlayerErrors !== false;
   }
@@ -2137,6 +2141,7 @@ async function updatePreferences(updates, { silent = false } = {}) {
     autoClaimChannelPoints: ["popup.preferences.autoClaimEnabled", "popup.preferences.autoClaimDisabled"],
     autoRefreshPlayerErrors: ["popup.preferences.autoRefreshEnabled", "popup.preferences.autoRefreshDisabled"],
     enablePipButton: ["popup.preferences.pipButtonEnabled", "popup.preferences.pipButtonDisabled"],
+    enableYoutubeClip: ["popup.preferences.youtubeClipEnabled", "popup.preferences.youtubeClipDisabled"],
     enableClipDownload: ["popup.preferences.clipDownloadEnabled", "popup.preferences.clipDownloadDisabled"],
     keepQualityInBackground: ["popup.preferences.keepQualityEnabled", "popup.preferences.keepQualityDisabled"],
     enableFastForwardButton: ["popup.preferences.fastForwardEnabled", "popup.preferences.fastForwardDisabled"],
@@ -2673,6 +2678,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
     pipButtonToggle?.addEventListener("change", (e) => {
       updatePreferences({ enablePipButton: e.target.checked });
+    });
+    youtubeClipToggle?.addEventListener("change", (e) => {
+      updatePreferences({ enableYoutubeClip: e.target.checked });
     });
     autoRefreshToggle?.addEventListener("change", (e) => {
       updatePreferences({ autoRefreshPlayerErrors: e.target.checked });

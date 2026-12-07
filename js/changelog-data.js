@@ -52,6 +52,66 @@ const FALLBACK_LANGUAGE = "en";
 export const RELEASES = [
 
   {
+    version: "26.12.7",
+    "date": "2026-12-07",
+    "title": {
+      "fr": "Des clips directement sur YouTube",
+      "en": "Clips right on YouTube",
+      "es": "Clips directamente en YouTube",
+      "pt-BR": "Clipes direto no YouTube",
+      "de": "Clips direkt auf YouTube",
+      "it": "Clip direttamente su YouTube",
+      "pl": "Klipy prosto z YouTube",
+      "tr": "YouTube'da doğrudan klipler",
+      "ru": "Клипы прямо на YouTube",
+      "ja": "YouTubeでそのままクリップ",
+      "ko": "YouTube에서 바로 클립",
+      "ar": "مقاطع مباشرة على YouTube",
+      "uk": "Кліпи просто на YouTube"
+    },
+    "changes": [
+      {
+        "type": "new",
+        "area": "interface",
+        "text": {
+          "fr": "Deux boutons dédiés Clip et REC dans le lecteur YouTube : capture instantanément les 30 ou 60 dernières secondes (Instant Replay, Alt+X) sur les lives et Premières YouTube, ou enregistre n'importe quelle vidéo d'un clic avec REC.",
+          "en": "Two dedicated Clip and REC buttons inside the YouTube player: instantly capture the last 30 or 60 seconds (Instant Replay, Alt+X) on YouTube lives and Premieres, or record any video in one click with REC.",
+          "es": "Dos botones dedicados Clip y REC en el reproductor de YouTube: captura al instante los últimos 30 o 60 segundos (Instant Replay, Alt+X) en directos y estrenos de YouTube, o graba cualquier vídeo con un clic usando REC.",
+          "pt-BR": "Dois botões dedicados Clipe e REC no player do YouTube: capture na hora os últimos 30 ou 60 segundos (Instant Replay, Alt+X) em lives e estreias do YouTube, ou grave qualquer vídeo com um clique usando REC.",
+          "de": "Zwei eigene Schaltflächen Clip und REC im YouTube-Player: Nimm die letzten 30 oder 60 Sekunden sofort per Instant Replay auf (Alt+X) bei YouTube-Livestreams und Premieren, oder zeichne jedes Video mit einem Klick auf REC auf.",
+          "it": "Due pulsanti dedicati Clip e REC nel player YouTube: cattura all'istante gli ultimi 30 o 60 secondi (Instant Replay, Alt+X) su live e Première di YouTube, oppure registra qualsiasi video con un clic su REC.",
+          "pl": "Dwa osobne przyciski Klip i REC w odtwarzaczu YouTube: błyskawicznie zapisz ostatnie 30 lub 60 sekund (Instant Replay, Alt+X) na transmisjach i premierach YouTube albo nagraj dowolny film jednym kliknięciem REC.",
+          "tr": "YouTube oynatıcısında iki ayrı Klip ve REC düğmesi: YouTube canlı yayınlarında ve prömiyerlerinde son 30 veya 60 saniyeyi anında yakala (Instant Replay, Alt+X) ya da REC ile herhangi bir videoyu tek tıkla kaydet.",
+          "ru": "Две отдельные кнопки «Клип» и REC в плеере YouTube: мгновенно сохраняй последние 30 или 60 секунд (Instant Replay, Alt+X) на стримах и премьерах YouTube или записывай любое видео в один клик кнопкой REC.",
+          "ja": "YouTubeプレーヤーにクリップとRECの2つの専用ボタンを追加：YouTubeのライブとプレミア公開で直前30秒または60秒を瞬時に保存（Instant Replay、Alt+X）、その他の動画もRECボタンでワンクリック録画できます。",
+          "ko": "YouTube 플레이어에 클립과 REC 전용 버튼 2개 추가: YouTube 라이브와 최초 공개에서 최근 30초 또는 60초를 즉시 저장(Instant Replay, Alt+X)하고, 일반 동영상도 REC 버튼으로 원클릭 녹화할 수 있어요.",
+          "ar": "زران مخصصان للمقاطع وREC داخل مشغل YouTube: التقط آخر 30 أو 60 ثانية فورًا (Instant Replay، اختصار Alt+X) على البث المباشر والعروض الأولى في YouTube، أو سجّل أي فيديو بنقرة واحدة عبر REC.",
+          "uk": "Дві окремі кнопки «Кліп» і REC у плеєрі YouTube: миттєво захоплюй останні 30 або 60 секунд (Instant Replay, Alt+X) на стрімах і прем'єрах YouTube або записуй будь-яке відео одним кліком кнопкою REC."
+        }
+      },
+      {
+        "type": "new",
+        "area": "interface",
+        "text": {
+          "fr": "Mini-éditeur intégré sur YouTube : ajuste le début et la fin du clip, donne-lui un titre, copie le lien horodaté ou télécharge la vidéo en MP4/WebM. Chaque clip apparaît aussi dans l'onglet Clips de StreamPulse.",
+          "en": "Built-in mini-editor on YouTube: trim start and end points, title your clip, copy the timestamped link or download as MP4/WebM. Every clip also shows up in the StreamPulse Clips tab.",
+          "es": "Mini-editor integrado en YouTube: ajusta el inicio y el final del clip, ponle título, copia el enlace con marca de tiempo o descarga el vídeo en MP4/WebM. Cada clip aparece también en la pestaña Clips de StreamPulse.",
+          "pt-BR": "Mini-editor integrado no YouTube: ajuste o início e o fim do clipe, escolha um título, copie o link com tempo ou baixe em MP4/WebM. Cada clipe também aparece na aba Clipes do StreamPulse.",
+          "de": "Integrierter Mini-Editor auf YouTube: Schneide Start und Ende zu, gib dem Clip einen Titel, kopiere den Link mit Zeitstempel oder lade das Video als MP4/WebM herunter. Jeder Clip erscheint auch im Tab Clips von StreamPulse.",
+          "it": "Mini-editor integrato su YouTube: regola inizio e fine della clip, aggiungi un titolo, copia il link con timestamp o scarica il video in MP4/WebM. Ogni clip compare anche nella scheda Clip di StreamPulse.",
+          "pl": "Wbudowany mini-edytor na YouTube: przytnij początek i koniec klipu, nadaj tytuł, skopiuj link ze znacznikiem czasu lub pobierz wideo w MP4/WebM. Każdy klip trafia też do zakładki Klipy w StreamPulse.",
+          "tr": "YouTube üzerinde yerleşik mini düzenleyici: klibin başlangıcını ve bitişini kırp, başlık ver, zaman damgalı bağlantıyı kopyala veya MP4/WebM olarak indir. Her klip StreamPulse Klipler sekmesinde de görünür.",
+          "ru": "Встроенный мини-редактор на YouTube: обрежь начало и конец клипа, дай название, скопируй ссылку с таймкодом или скачай видео в MP4/WebM. Каждый клип также появляется во вкладке «Клипы» StreamPulse.",
+          "ja": "YouTube上にミニエディターを内蔵：開始・終了位置のトリミング、タイトル入力、タイムスタンプ付きリンクのコピー、MP4/WebMでのダウンロードが可能。作成したクリップはStreamPulseのクリップタブにも残ります。",
+          "ko": "YouTube 내장 미니 편집기: 클립의 시작과 끝을 자르고 제목을 붙이거나 타임스탬프 링크를 복사하고 MP4/WebM으로 다운로드할 수 있어요. 만든 클립은 StreamPulse 클립 탭에도 표시돼요.",
+          "ar": "محرر مصغر مدمج على YouTube: قص البداية والنهاية، أضف عنوانًا، انسخ الرابط بالوقت المحدد أو نزّل الفيديو بصيغة MP4/WebM. يظهر كل مقطع أيضًا في تبويب المقاطع في StreamPulse.",
+          "uk": "Вбудований міні-редактор на YouTube: обріж початок і кінець кліпу, додай назву, скопіюй посилання з таймкодом або завантаж відео у MP4/WebM. Кожен кліп також з'являється у вкладці «Кліпи» StreamPulse."
+        }
+      }
+    ]
+  },
+
+  {
     version: "26.11.24",
     "date": "2026-11-24",
     "title": {
