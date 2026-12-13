@@ -1000,6 +1000,10 @@ export default {
       "settings": "Ajustes"
     },
     "refresh": "Actualizar",
+    "resize": {
+      "grip": "Arrastra para cambiar el tamaño · doble clic: tamaño original",
+      "detach": "Abrir en una ventana"
+    },
     "greetingLiveCount": {
       "one": "{{count}} streamer en directo",
       "many": "{{count}} streamers en directo",
@@ -1290,6 +1294,10 @@ export default {
       "missing": "Este enlace se ha eliminado en otra parte. Cancela la edición y, si hace falta, añádelo de nuevo.",
       "readError": "No se ha podido cargar tu lista. Actualiza la página para volver a intentarlo.",
       "writeError": "No se ha podido guardar tu cambio. Tu borrador sigue aquí; inténtalo de nuevo."
+    },
+    "mosaic": {
+      "open": "Multivista",
+      "title": "Mira tus directos lado a lado"
     },
     "bulkAdd": {
       "open": "Añade varios streamers a la vez"

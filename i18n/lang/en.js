@@ -992,6 +992,10 @@ export default {
       "settings": "Settings"
     },
     "refresh": "Refresh",
+    "resize": {
+      "grip": "Drag to resize · double-click for the original size",
+      "detach": "Open in a window"
+    },
     "greetingLiveCount": {
       "one": "{{count}} streamer live",
       "other": "{{count}} streamers live"
@@ -1281,6 +1285,10 @@ export default {
       "missing": "This link was removed elsewhere. Cancel editing, then add it again if needed.",
       "readError": "Your list could not be loaded. Refresh to try again.",
       "writeError": "Your change could not be saved. Your draft is still here; try again."
+    },
+    "mosaic": {
+      "open": "Multiview",
+      "title": "Watch your live streamers side by side"
     },
     "bulkAdd": {
       "open": "Add several streamers"

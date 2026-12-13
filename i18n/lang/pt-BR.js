@@ -1000,6 +1000,10 @@ export default {
       "settings": "Configurações"
     },
     "refresh": "Atualizar",
+    "resize": {
+      "grip": "Arraste para redimensionar · clique duplo: tamanho original",
+      "detach": "Abrir em uma janela"
+    },
     "greetingLiveCount": {
       "one": "{{count}} streamer ao vivo",
       "many": "{{count}} streamers ao vivo",
@@ -1290,6 +1294,10 @@ export default {
       "missing": "Esse link foi removido em outro lugar. Cancela a edição e, se precisar, adiciona de novo.",
       "readError": "Não foi possível carregar sua lista. Atualize a página para tentar novamente.",
       "writeError": "Não foi possível salvar sua alteração. Seu rascunho ainda está aqui; tente de novo."
+    },
+    "mosaic": {
+      "open": "Multiview",
+      "title": "Assista às suas lives lado a lado"
     },
     "bulkAdd": {
       "open": "Adicione vários streamers de uma vez só"

@@ -984,6 +984,10 @@ export default {
       "settings": "설정"
     },
     "refresh": "새로 고침",
+    "resize": {
+      "grip": "드래그해서 크기 조절 · 더블클릭하면 원래 크기",
+      "detach": "창으로 열기"
+    },
     "greetingLiveCount": {
       "other": "{{count}}명의 스트리머가 생방송 중입니다"
     },
@@ -1272,6 +1276,10 @@ export default {
       "missing": "이 링크는 다른 곳에서 삭제되었습니다. 편집을 취소한 후, 필요한 경우 다시 추가해 주세요.",
       "readError": "목록을 불러올 수 없습니다. 새로 고침 후 다시 시도해 주세요.",
       "writeError": "변경 사항을 저장할 수 없습니다. 초안은 그대로 남아 있습니다. 다시 시도해 주세요."
+    },
+    "mosaic": {
+      "open": "멀티뷰",
+      "title": "방송을 나란히 보기"
     },
     "bulkAdd": {
       "open": "스트리머 여러 명을 한 번에 추가하기"

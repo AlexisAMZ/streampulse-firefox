@@ -52,6 +52,81 @@ const FALLBACK_LANGUAGE = "en";
 export const RELEASES = [
 
   {
+    version: "26.12.13",
+    "date": "2026-12-13",
+    "title": {
+      "fr": "Tous tes lives, côte à côte",
+      "en": "All your lives, side by side",
+      "es": "Todos tus directos, lado a lado",
+      "pt-BR": "Todas as suas lives, lado a lado",
+      "de": "Alle deine Streams, Seite an Seite",
+      "it": "Tutte le tue live, fianco a fianco",
+      "pl": "Wszystkie transmisje, obok siebie",
+      "tr": "Tüm yayınların, yan yana",
+      "ru": "Все ваши стримы, бок о бок",
+      "ja": "すべての配信を、並べて視聴",
+      "ko": "모든 방송을, 나란히",
+      "ar": "كل بثوثك، جنبًا إلى جنب",
+      "uk": "Усі ваші стріми, пліч-о-пліч"
+    },
+    "subtitle": {
+      "fr": "La mosaïque arrive, et la popup se règle au pixel près.",
+      "en": "Multiview arrives, and the popup now resizes to the pixel.",
+      "es": "Llega la multivista, y la popup se ajusta al píxel.",
+      "pt-BR": "O multiview chegou, e o popup agora se ajusta no pixel.",
+      "de": "Multiview ist da, und das Popup lässt sich pixelgenau anpassen.",
+      "it": "Arriva la multivista, e il popup si regola al pixel.",
+      "pl": "Pojawia się multiview, a popup można ustawić co do piksela.",
+      "tr": "Çoklu görünüm geldi, popup artık piksel piksel ayarlanıyor.",
+      "ru": "Появился мультипросмотр, а размер попапа настраивается с точностью до пикселя.",
+      "ja": "マルチビューが登場。ポップアップはピクセル単位で調整できます。",
+      "ko": "멀티뷰가 추가되었고, 팝업은 픽셀 단위로 조절됩니다.",
+      "ar": "العرض المتعدد وصل، والنافذة المنبثقة تُضبط بدقة البكسل.",
+      "uk": "З’явився мультиперегляд, а розмір попапа налаштовується з точністю до пікселя."
+    },
+    "changes": [
+      {
+        "type": "new",
+        "area": "interface",
+        "text": {
+          "fr": "Mosaïque : dès que deux de tes streamers sont en live, un bouton du dock les ouvre côte à côte sur streampulse.tech. Trois dispositions au choix : grille égale, scène avec vignettes, ou toile libre où tu places et redimensionnes chaque live au pixel. Chat à côté, jusqu'à 9 lives Twitch, Kick et YouTube.",
+          "en": "Multiview: as soon as two of your streamers are live, a dock button opens them side by side on streampulse.tech. Pick one of three layouts: equal grid, stage with thumbnails, or a free canvas where you place and resize each live to the pixel. Chat on the side, up to 9 Twitch, Kick and YouTube lives.",
+          "es": "Multivista: en cuanto dos de tus streamers están en directo, un botón del dock los abre lado a lado en streampulse.tech. Tres disposiciones a elegir: cuadrícula igual, escenario con miniaturas o lienzo libre donde colocas y redimensionas cada directo al píxel. Chat al lado, hasta 9 directos de Twitch, Kick y YouTube.",
+          "pt-BR": "Multiview: assim que dois dos seus streamers estiverem ao vivo, um botão do dock abre todos lado a lado em streampulse.tech. Três disposições à escolha: grade igual, palco com miniaturas ou tela livre, onde você posiciona e redimensiona cada live no pixel. Chat ao lado, até 9 lives da Twitch, do Kick e do YouTube.",
+          "de": "Multiview: Sobald zwei deiner Streamer live sind, öffnet ein Button im Dock sie nebeneinander auf streampulse.tech. Drei Anordnungen zur Wahl: gleichmäßiges Raster, Bühne mit Vorschaubildern oder freie Fläche, auf der du jeden Stream pixelgenau platzierst und skalierst. Chat daneben, bis zu 9 Streams von Twitch, Kick und YouTube.",
+          "it": "Multivista: appena due dei tuoi streamer sono in live, un pulsante del dock li apre uno accanto all’altro su streampulse.tech. Tre disposizioni a scelta: griglia uguale, palco con miniature o tela libera dove posizioni e ridimensioni ogni live al pixel. Chat di fianco, fino a 9 live di Twitch, Kick e YouTube.",
+          "pl": "Multiview: gdy co najmniej dwóch twoich streamerów jest na żywo, przycisk w docku otwiera ich obok siebie na streampulse.tech. Trzy układy do wyboru: równa siatka, scena z miniaturami albo dowolny układ, w którym ustawiasz i skalujesz każdą transmisję co do piksela. Czat obok, do 9 transmisji z Twitch, Kick i YouTube.",
+          "tr": "Çoklu görünüm: yayıncılarından ikisi canlı olur olmaz, dock’taki bir düğme onları streampulse.tech üzerinde yan yana açar. Üç düzen arasından seç: eşit ızgara, küçük resimli sahne veya her yayını piksel piksel yerleştirip boyutlandırdığın serbest alan. Sohbet yanında, en fazla 9 Twitch, Kick ve YouTube yayını.",
+          "ru": "Мультипросмотр: как только двое ваших стримеров в эфире, кнопка в доке открывает их рядом на streampulse.tech. Три раскладки на выбор: равная сетка, сцена с миниатюрами или свободное полотно, где каждый стрим можно разместить и растянуть с точностью до пикселя. Чат сбоку, до 9 стримов Twitch, Kick и YouTube.",
+          "ja": "マルチビュー：ストリーマーが 2 人以上配信中になると、ドックのボタンから streampulse.tech で並べて視聴できます。レイアウトは 3 種類：均等グリッド、サムネイル付きステージ、各配信をピクセル単位で配置・サイズ変更できるフリーキャンバス。横にチャット、Twitch・Kick・YouTube の配信を最大 9 件まで。",
+          "ko": "멀티뷰: 스트리머 두 명 이상이 방송 중이면 독의 버튼으로 streampulse.tech에서 나란히 볼 수 있습니다. 배치는 세 가지: 균등 그리드, 썸네일이 있는 무대, 각 방송을 픽셀 단위로 배치하고 크기를 조절하는 자유 캔버스. 옆에는 채팅, Twitch·Kick·YouTube 방송을 최대 9개까지.",
+          "ar": "العرض المتعدد: فور أن يبدأ اثنان من البثّاثين لديك البث، يفتحهما زر في الشريط السفلي جنبًا إلى جنب على streampulse.tech. ثلاثة تخطيطات للاختيار: شبكة متساوية، مسرح مع مصغّرات، أو لوحة حرة تضع فيها كل بث وتغيّر حجمه بدقة البكسل. الدردشة بجانبها، وحتى 9 بثوث من Twitch و Kick و YouTube.",
+          "uk": "Мультиперегляд: щойно двоє ваших стримерів в ефірі, кнопка в доку відкриває їх поруч на streampulse.tech. Три розкладки на вибір: рівна сітка, сцена з мініатюрами або вільне полотно, де кожен стрім можна розмістити й розтягнути з точністю до пікселя. Чат збоку, до 9 стрімів Twitch, Kick і YouTube."
+        }
+      },
+      {
+        "type": "improved",
+        "area": "interface",
+        "text": {
+          "fr": "Popup redimensionnable, en plus précis : tire le bord du côté pour la largeur seule, le bord du bas pour la hauteur seule, le coin pour les deux. La taille s'affiche en pixels pendant le geste, et les flèches du clavier bougent d'un pixel (20 avec Maj).",
+          "en": "Resizable popup, now more precise: pull the side edge for width only, the bottom edge for height only, the corner for both. The size shows in pixels while you drag, and the arrow keys move by one pixel (20 with Shift).",
+          "es": "Popup redimensionable, ahora más precisa: tira del borde lateral para cambiar solo el ancho, del borde inferior para solo el alto y de la esquina para ambos. El tamaño se muestra en píxeles durante el gesto y las flechas del teclado mueven un píxel (20 con Mayús).",
+          "pt-BR": "Popup redimensionável, agora mais preciso: puxe a borda lateral para mudar só a largura, a borda inferior para só a altura e o canto para as duas. O tamanho aparece em pixels durante o gesto, e as setas do teclado movem um pixel (20 com Shift).",
+          "de": "Popup-Größe, jetzt genauer: Zieh am seitlichen Rand nur für die Breite, am unteren Rand nur für die Höhe, an der Ecke für beides. Die Größe wird beim Ziehen in Pixeln angezeigt, und die Pfeiltasten bewegen um ein Pixel (20 mit Umschalt).",
+          "it": "Popup ridimensionabile, ora più preciso: tira il bordo laterale per la sola larghezza, il bordo inferiore per la sola altezza, l’angolo per entrambe. La dimensione appare in pixel durante il gesto e le frecce della tastiera spostano di un pixel (20 con Maiusc).",
+          "pl": "Zmiana rozmiaru popupu, teraz dokładniejsza: pociągnij boczną krawędź, by zmienić tylko szerokość, dolną, by zmienić tylko wysokość, a róg, by zmienić obie. Rozmiar jest pokazywany w pikselach podczas przeciągania, a strzałki na klawiaturze przesuwają o jeden piksel (o 20 z Shift).",
+          "tr": "Yeniden boyutlandırılabilir popup artık daha hassas: yalnızca genişlik için yan kenarı, yalnızca yükseklik için alt kenarı, ikisi için köşeyi çek. Boyut sürüklerken piksel olarak görünür ve ok tuşları bir piksel kaydırır (Shift ile 20).",
+          "ru": "Размер попапа, теперь точнее: тяните боковой край, чтобы менять только ширину, нижний край, чтобы менять только высоту, и угол для обоих. Размер показывается в пикселях во время перетаскивания, а стрелки на клавиатуре сдвигают на один пиксель (на 20 с Shift).",
+          "ja": "ポップアップのサイズ変更がより正確に：横の端で幅だけ、下の端で高さだけ、角で両方を変えられます。ドラッグ中はサイズがピクセルで表示され、矢印キーで 1 ピクセルずつ（Shift で 20 ピクセル）動かせます。",
+          "ko": "팝업 크기 조절이 더 정밀해졌습니다: 옆 가장자리는 너비만, 아래 가장자리는 높이만, 모서리는 둘 다 바꿉니다. 끄는 동안 크기가 픽셀로 표시되고, 화살표 키는 1픽셀씩(Shift와 함께 20픽셀) 움직입니다.",
+          "ar": "تغيير حجم النافذة المنبثقة صار أدق: اسحب الحافة الجانبية لتغيير العرض فقط، والحافة السفلية لتغيير الارتفاع فقط، والزاوية لتغيير الاثنين. يظهر الحجم بالبكسل أثناء السحب، وتحرّك مفاتيح الأسهم بكسلًا واحدًا (20 مع Shift).",
+          "uk": "Розмір попапа, тепер точніше: тягніть бічний край, щоб змінити лише ширину, нижній край, щоб змінити лише висоту, і кут для обох. Розмір показується в пікселях під час перетягування, а стрілки на клавіатурі зсувають на один піксель (на 20 із Shift)."
+        }
+      }
+    ]
+  },
+
+  {
     version: "26.12.7",
     "date": "2026-12-07",
     "title": {
@@ -106,6 +181,104 @@ export const RELEASES = [
           "ko": "YouTube 내장 미니 편집기: 클립의 시작과 끝을 자르고 제목을 붙이거나 타임스탬프 링크를 복사하고 MP4/WebM으로 다운로드할 수 있어요. 만든 클립은 StreamPulse 클립 탭에도 표시돼요.",
           "ar": "محرر مصغر مدمج على YouTube: قص البداية والنهاية، أضف عنوانًا، انسخ الرابط بالوقت المحدد أو نزّل الفيديو بصيغة MP4/WebM. يظهر كل مقطع أيضًا في تبويب المقاطع في StreamPulse.",
           "uk": "Вбудований міні-редактор на YouTube: обріж початок і кінець кліпу, додай назву, скопіюй посилання з таймкодом або завантаж відео у MP4/WebM. Кожен кліп також з'являється у вкладці «Кліпи» StreamPulse."
+        }
+      }
+    ]
+  },
+
+  {
+    version: "26.12.5",
+    "date": "2026-12-05",
+    "title": {
+      "fr": "Une popup à ta taille",
+      "en": "A popup your size",
+      "es": "Un popup a tu medida",
+      "pt-BR": "Um popup do seu tamanho",
+      "de": "Ein Popup in deiner Größe",
+      "it": "Un popup su misura",
+      "pl": "Popup w Twoim rozmiarze",
+      "tr": "Senin boyutunda bir pencere",
+      "ru": "Окно нужного тебе размера",
+      "ja": "好きなサイズのポップアップ",
+      "ko": "원하는 크기의 팝업",
+      "ar": "نافذة بالحجم الذي تريده",
+      "uk": "Вікно потрібного тобі розміру"
+    },
+    "changes": [
+      {
+        "type": "new",
+        "area": "interface",
+        "text": {
+          "fr": "Popup redimensionnable : tire le coin du bas pour l'agrandir ou la réduire, en largeur comme en hauteur. Double-clic sur le coin pour revenir à la taille d'origine. La taille choisie est retenue.",
+          "en": "Resizable popup: drag the bottom corner to make it bigger or smaller, wider or taller. Double-click the corner to go back to the original size. Your size is remembered.",
+          "es": "Popup redimensionable: arrastra la esquina inferior para agrandarlo o reducirlo, a lo ancho o a lo alto. Doble clic en la esquina para volver al tamaño original. El tamaño elegido se guarda.",
+          "pt-BR": "Popup redimensionável: arraste o canto de baixo para aumentar ou diminuir, na largura ou na altura. Clique duas vezes no canto para voltar ao tamanho original. O tamanho escolhido fica salvo.",
+          "de": "Größenverstellbares Popup: Zieh an der unteren Ecke, um es zu vergrößern oder zu verkleinern, in der Breite wie in der Höhe. Doppelklick auf die Ecke stellt die ursprüngliche Größe wieder her. Die gewählte Größe bleibt gespeichert.",
+          "it": "Popup ridimensionabile: trascina l'angolo in basso per ingrandirlo o rimpicciolirlo, in larghezza o in altezza. Doppio clic sull'angolo per tornare alla dimensione originale. La dimensione scelta viene ricordata.",
+          "pl": "Popup ze zmienianym rozmiarem: przeciągnij dolny róg, aby go powiększyć lub zmniejszyć, wszerz i wzwyż. Dwuklik w róg przywraca rozmiar początkowy. Wybrany rozmiar zostaje zapamiętany.",
+          "tr": "Boyutu değişen pencere: büyütmek ya da küçültmek için alt köşeyi sürükle, genişlikte de yükseklikte de. Özgün boyuta dönmek için köşeye çift tıkla. Seçtiğin boyut hatırlanır.",
+          "ru": "Окно меняет размер: потяни за нижний угол, чтобы сделать его больше или меньше, шире или выше. Двойной щелчок по углу возвращает исходный размер. Выбранный размер запоминается.",
+          "ja": "ポップアップのサイズを変更できるように：下の角をドラッグして、幅も高さも自由に拡大・縮小できます。角をダブルクリックすると元のサイズに戻ります。選んだサイズは記憶されます。",
+          "ko": "팝업 크기 조절: 아래쪽 모서리를 끌어 가로와 세로 모두 크게 또는 작게 만들 수 있어요. 모서리를 더블클릭하면 원래 크기로 돌아가요. 고른 크기는 기억돼요.",
+          "ar": "نافذة قابلة لتغيير الحجم: اسحب الزاوية السفلية لتكبيرها أو تصغيرها عرضًا وطولًا. انقر نقرًا مزدوجًا على الزاوية للعودة إلى الحجم الأصلي. يُحفظ الحجم الذي تختاره.",
+          "uk": "Вікно змінює розмір: потягни за нижній кут, щоб зробити його більшим чи меншим, ширшим чи вищим. Подвійне клацання по куту повертає початковий розмір. Вибраний розмір запам'ятовується."
+        }
+      },
+      {
+        "type": "new",
+        "area": "interface",
+        "text": {
+          "fr": "Nouveau bouton « Ouvrir dans une fenêtre » en haut de la popup : StreamPulse s'ouvre dans sa propre fenêtre, que tu agrandis autant que ton écran le permet.",
+          "en": "New “Open in a window” button at the top of the popup: StreamPulse opens in its own window, as big as your screen allows.",
+          "es": "Nuevo botón «Abrir en una ventana» arriba del popup: StreamPulse se abre en su propia ventana, tan grande como permita tu pantalla.",
+          "pt-BR": "Novo botão «Abrir em uma janela» no topo do popup: o StreamPulse abre na própria janela, do tamanho que a sua tela permitir.",
+          "de": "Neue Schaltfläche „In einem Fenster öffnen“ oben im Popup: StreamPulse öffnet sich in einem eigenen Fenster, so groß, wie dein Bildschirm es zulässt.",
+          "it": "Nuovo pulsante «Apri in una finestra» in alto nel popup: StreamPulse si apre in una finestra tutta sua, grande quanto il tuo schermo consente.",
+          "pl": "Nowy przycisk „Otwórz w oknie” u góry popupu: StreamPulse otwiera się we własnym oknie, tak dużym, jak pozwala ekran.",
+          "tr": "Pencerenin üstünde yeni «Pencerede aç» düğmesi: StreamPulse kendi penceresinde açılır, ekranın izin verdiği kadar büyütebilirsin.",
+          "ru": "Новая кнопка «Открыть в окне» вверху: StreamPulse открывается в отдельном окне, которое можно растянуть на весь экран.",
+          "ja": "ポップアップ上部に新しい「ウィンドウで開く」ボタン：StreamPulseが専用のウィンドウで開き、画面いっぱいまで広げられます。",
+          "ko": "팝업 위쪽에 새 '창에서 열기' 버튼: StreamPulse가 별도 창으로 열리고, 화면이 허락하는 만큼 키울 수 있어요.",
+          "ar": "زر جديد «فتح في نافذة» أعلى النافذة المنبثقة: يُفتح StreamPulse في نافذته الخاصة، بالحجم الذي تسمح به شاشتك.",
+          "uk": "Нова кнопка «Відкрити у вікні» вгорі: StreamPulse відкривається в окремому вікні, яке можна розтягнути на весь екран."
+        }
+      },
+      {
+        "type": "improved",
+        "area": "interface",
+        "text": {
+          "fr": "Tout suit la taille : les lives passent en grille dès qu'il y a la place, et quand elle manque, les onglets et la colonne des réglages ne gardent que leurs icônes.",
+          "en": "Everything follows the size: lives switch to a grid as soon as there is room, and when space runs short, the tabs and the settings column keep only their icons.",
+          "es": "Todo sigue el tamaño: los directos pasan a cuadrícula en cuanto hay sitio y, cuando falta espacio, las pestañas y la columna de ajustes solo muestran sus iconos.",
+          "pt-BR": "Tudo acompanha o tamanho: as lives viram uma grade assim que há espaço e, quando falta, as abas e a coluna de ajustes ficam só com os ícones.",
+          "de": "Alles passt sich der Größe an: Livestreams erscheinen als Raster, sobald Platz ist, und wenn er knapp wird, zeigen die Tabs und die Einstellungsspalte nur noch ihre Symbole.",
+          "it": "Tutto segue la dimensione: le live passano a griglia appena c'è spazio e, quando manca, le schede e la colonna delle impostazioni mostrano solo le icone.",
+          "pl": "Wszystko dopasowuje się do rozmiaru: transmisje układają się w siatkę, gdy jest miejsce, a gdy go brakuje, karty i kolumna ustawień pokazują tylko ikony.",
+          "tr": "Her şey boyuta uyar: yer olduğunda yayınlar ızgaraya geçer, yer daraldığında sekmeler ve ayarlar sütunu yalnızca simgelerini gösterir.",
+          "ru": "Всё подстраивается под размер: трансляции выстраиваются сеткой, когда хватает места, а когда его мало, вкладки и колонка настроек оставляют только значки.",
+          "ja": "すべてがサイズに合わせて変わります：余裕があれば配信がグリッド表示になり、狭いときはタブと設定の列がアイコンだけになります。",
+          "ko": "모든 게 크기에 맞춰져요: 공간이 생기면 방송이 그리드로 바뀌고, 좁아지면 탭과 설정 열이 아이콘만 남겨요.",
+          "ar": "كل شيء يتبع الحجم: تتحول البثوث إلى شبكة متى توفرت المساحة، وعندما تضيق تُبقي علامات التبويب وعمود الإعدادات أيقوناتها فقط.",
+          "uk": "Усе підлаштовується під розмір: трансляції стають сіткою, щойно є місце, а коли його бракує, вкладки й колонка налаштувань залишають лише значки."
+        }
+      },
+      {
+        "type": "fix",
+        "area": "fixes",
+        "text": {
+          "fr": "Historique : plus de grand vide au-dessus des lives pendant l'essai StreamPulse+.",
+          "en": "History: no more big empty gap above the lives during the StreamPulse+ trial.",
+          "es": "Historial: ya no hay un gran hueco vacío encima de los directos durante la prueba de StreamPulse+.",
+          "pt-BR": "Histórico: acabou o grande espaço vazio acima das lives durante o teste do StreamPulse+.",
+          "de": "Verlauf: keine große Lücke mehr über den Livestreams während der StreamPulse+-Testphase.",
+          "it": "Cronologia: niente più grande spazio vuoto sopra le live durante la prova di StreamPulse+.",
+          "pl": "Historia: koniec z dużą pustą przestrzenią nad transmisjami w czasie okresu próbnego StreamPulse+.",
+          "tr": "Geçmiş: StreamPulse+ denemesi sırasında yayınların üstündeki büyük boşluk kalktı.",
+          "ru": "История: больше нет большого пустого места над трансляциями во время пробного StreamPulse+.",
+          "ja": "履歴：StreamPulse+ お試し中に配信の上にできていた大きな空白がなくなりました。",
+          "ko": "기록: StreamPulse+ 체험 중 방송 위에 생기던 큰 빈 공간이 사라졌어요.",
+          "ar": "السجل: لم يعد هناك فراغ كبير فوق البثوث أثناء تجربة StreamPulse+.",
+          "uk": "Історія: більше немає великого порожнього місця над трансляціями під час пробного StreamPulse+."
         }
       }
     ]

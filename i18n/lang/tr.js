@@ -992,6 +992,10 @@ export default {
       "settings": "Ayarlar"
     },
     "refresh": "Yenile",
+    "resize": {
+      "grip": "Boyutlandırmak için sürükle · çift tıkla: varsayılan boyut",
+      "detach": "Pencerede aç"
+    },
     "greetingLiveCount": {
       "one": "{{count}} yayıncı canlı yayında",
       "other": "{{count}} canlı yayıncı"
@@ -1281,6 +1285,10 @@ export default {
       "missing": "Bu bağlantı başka bir yerde kaldırılmıştır. Düzenlemeyi iptal edin, ardından gerekirse tekrar ekleyin.",
       "readError": "Listeniz yüklenemedi. Yenile düğmesine basarak tekrar deneyin.",
       "writeError": "Değişikliğiniz kaydedilemedi. Taslağınız hâlâ burada; lütfen tekrar deneyin."
+    },
+    "mosaic": {
+      "open": "Çoklu görünüm",
+      "title": "Yayınlarını yan yana izle"
     },
     "bulkAdd": {
       "open": "Aynı anda birden fazla yayıncı ekleyin"

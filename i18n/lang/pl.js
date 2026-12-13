@@ -1008,6 +1008,10 @@ export default {
       "settings": "Ustawienia"
     },
     "refresh": "Odśwież",
+    "resize": {
+      "grip": "Przeciągnij, aby zmienić rozmiar · dwuklik: rozmiar domyślny",
+      "detach": "Otwórz w oknie"
+    },
     "greetingLiveCount": {
       "one": "{{count}} streamer na żywo",
       "few": "Streamerzy na żywo: {{count}}",
@@ -1299,6 +1303,10 @@ export default {
       "missing": "Ten link został usunięty gdzie indziej. Anuluj edycję, a potem dodaj go ponownie, jeśli trzeba.",
       "readError": "Nie udało się załadować listy. Odśwież stronę i spróbuj ponownie.",
       "writeError": "Nie udało się zapisać zmian. Twój szkic nadal tu jest; spróbuj jeszcze raz."
+    },
+    "mosaic": {
+      "open": "Multiview",
+      "title": "Oglądaj transmisje obok siebie"
     },
     "bulkAdd": {
       "open": "Dodaj kilku streamerów naraz"

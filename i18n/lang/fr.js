@@ -1000,6 +1000,10 @@ export default {
       "settings": "Réglages"
     },
     "refresh": "Actualiser",
+    "resize": {
+      "grip": "Tirer pour redimensionner · double-clic : taille d'origine",
+      "detach": "Ouvrir dans une fenêtre"
+    },
     "greetingLiveCount": {
       "one": "{{count}} streamer en live",
       "many": "{{count}} streamers en live",
@@ -1290,6 +1294,10 @@ export default {
       "missing": "Ce lien a été supprimé ailleurs. Annule la modification, puis rajoute-le si besoin.",
       "readError": "Impossible de charger ta liste. Actualise pour réessayer.",
       "writeError": "Ta modification n'a pas pu être enregistrée. Ton brouillon est toujours là ; réessaie."
+    },
+    "mosaic": {
+      "open": "Mosaïque",
+      "title": "Regarde tes lives côte à côte"
     },
     "bulkAdd": {
       "open": "Ajouter plusieurs streamers"
